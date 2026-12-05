@@ -8,11 +8,14 @@
 [![License](https://poser.pugx.org/sunnysideup/connect-to-database/license)](https://packagist.org/packages/sunnysideup/connect-to-database)
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/connect-to-database/d/monthly)](https://packagist.org/packages/sunnysideup/connect-to-database)
 
-## Documentation
+## TL;DR
 
--   [Developer Docs](docs/en/INDEX.md)
--   [User Guide](docs/en/userguide.md)
--   [API Docs](http://docs.ssmods.com/sunnysideup/connect-to-database/classes.xhtml)
+Use like this:
+
+
+```
+vendor/bin/sake-connect-to-database
+```
 
 ## Requirements
 
